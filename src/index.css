@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-reniec-blue: #0b4a99;
+  --color-reniec-light-blue: #e8f0fe;
+  --color-reniec-gray: #f4f6f8;
+  --color-reniec-text: #333333;
+  --color-reniec-muted: #6b7280;
+}
+
+body {
+  background-color: var(--color-reniec-gray);
+  color: var(--color-reniec-text);
+  font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
